@@ -1,2 +1,2 @@
 # Practice-Mock-APIs
-An area for me to practice mocking APIs for the first time
+An area to practice mocking APIs 
